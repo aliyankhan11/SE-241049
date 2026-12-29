@@ -1,30 +1,38 @@
-# DevOps Lecture 08 Assignment — SE-241049
 
-## Files
-- `app.js`: small Node.js HTTP application
-- `package.json`: project metadata and syntax-check script
-- `Dockerfile`: container image instructions
-- `.github/workflows/main.yml`: GitHub Actions CI/CD workflow
+# DevOps Assignment 
 
-## Before pushing
-1. Create a public Docker Hub repository named `se-241049`.
-2. In GitHub repository Settings → Secrets and variables → Actions, add:
-   - `DOCKER_USERNAME`: your Docker Hub username
-   - `DOCKER_PASSWORD`: a Docker Hub access token (not your account password)
-3. Ensure your GitHub repository is named `SE-241049` and its default branch is `main`.
+**Registration Number:** SE-241049
 
-## Important workflow behavior
-- Pushes to `main`: syntax check, Docker Hub login, extra check, build and push.
-- Pull requests targeting `main`: syntax check and extra check. Docker publishing is skipped for pull requests.
+## Project Description
 
-## Suggested first push
+This is my DevOps assignment project. I created a small Node.js application and uploaded it to GitHub. I also added Docker configuration and a GitHub Actions workflow.
+
+## Project Files
+
+- **app.js:** Main Node.js application.
+- **package.json:** Contains project information and scripts.
+- **Dockerfile:** Used to build the Docker image.
+- **.github/workflows/main.yml:** Contains the GitHub Actions workflow.
+
+## Technologies Used
+
+- Node.js
+- Git and GitHub
+- Docker
+- GitHub Actions
+
+## How to Run the Project
+
+1. Install Node.js.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run:
+
 ```bash
-git init
-git add .
-git commit -m "Initial DevOps project"
-git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/SE-241049.git
-git push -u origin main
+npm install
+node app.js
 ```
 
-Replace `YOUR_GITHUB_USERNAME` with your actual GitHub username.
+## GitHub Repository
+
+This project is stored in my GitHub repository: SE-241049.
